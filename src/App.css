@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-serif: "Bodoni Moda", Georgia, serif;
+  --font-supreme: "Supreme", "Manrope", sans-serif;
+
+  /* MCT Warm Clinical Luxury Palette */
+  --color-mct-base: #FAF8F5;
+  --color-mct-surface: #F2EDE6;
+  --color-mct-primary: #141C24;
+  --color-mct-secondary: #2B5B73;
+  --color-mct-accent: #B85D72;
+  --color-mct-muted: #5B6470;
+}
+
+:root {
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--color-mct-primary);
+  background-color: var(--color-mct-base);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background-color: var(--color-mct-base);
+  color: var(--color-mct-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-mct-base);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(20, 28, 36, 0.22);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(20, 28, 36, 0.4);
+}
+
+/* Selection Color */
+::selection {
+  background: rgba(43, 91, 115, 0.2);
+  color: var(--color-mct-primary);
+}
+
+.font-supreme {
+  font-family: var(--font-supreme);
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
